@@ -5,8 +5,8 @@ Modular telemetry validation and automated test platform
 Build a telemetry validation test stand.
 Collect data from an ESP32 and understand every line of code that makes it happen
 
-## Milestones
+# Milestones
 
-# Current milestone: Phase 1 - ESP32 telemetry
+## Current milestone: Phase 1 - ESP32 telemetry
 
-# Next milestone: Python telemetry server
+## Next milestone: Python telemetry server
